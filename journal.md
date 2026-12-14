@@ -7,8 +7,6 @@ Today's class was about full stack development. Before this I thought it just me
 
 Then we tried HTML and CSS. HTML gives the structure and CSS is for the design. I made a small page about myself. Bringing a div to the center took me some time, but flexbox worked.
 
-Commit: added intro and first webpage
-
 Hour 2: JavaScript, Git and GitHub
 
 JavaScript makes the page do things. I tried adding two numbers and got 22 for 2 + 2. The input value is a string, so I used Number() to fix it.
