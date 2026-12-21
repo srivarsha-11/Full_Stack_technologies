@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Record Explorer</h1>
+    <p>JavaScript functions, arrays, strings, objects and file handling</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add a student</h2>
+      <form id="studentForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" required>
+
+        <label for="mark">Mark (0–100)</label>
+        <input type="number" id="mark" min="0" max="100" required>
+
+        <button type="submit">Add student</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Summary</h2>
+      <p>Records: <strong id="count">0</strong></p>
+      <p>Average mark: <strong id="average">0</strong></p>
+      <p>Highest mark: <strong id="highest">0</strong></p>
+    </section>
+
+    <section>
+      <h2>Records</h2>
+      <label for="search">Search by name or subject</label>
+      <input type="search" id="search">
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Mark</th>
+            <th>Grade</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="records"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>File handling</h2>
+      <button type="button" id="exportBtn">Download JSON</button>
+
+      <label for="importFile">Import a JSON file</label>
+      <input type="file" id="importFile" accept=".json,application/json">
+
+      <button type="button" id="resetBtn">Reset sample data</button>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
