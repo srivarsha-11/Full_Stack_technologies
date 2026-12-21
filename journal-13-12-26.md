@@ -1,4 +1,4 @@
-           Node.js (understanding and download)
+                MongoDB, Express, React, Node.js and Angular
 Node.js lets us run JavaScript outside the browser. Earlier JavaScript worked only inside Chrome or Firefox, but with Node we can use it to make servers also. It also comes with npm (Node Package Manager), which is used to install packages like Express or React.
 
 1. Go to nodejs.org and download the LTS version (LTS is the stable one).
